@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_export"
+        android:title="@string/export" />
+
+    <item
+        android:id="@+id/menu_export_md"
+        android:title="@string/export_md" />
+
+    <item
+        android:id="@+id/menu_export_obsidian"
+        android:title="导出到 Obsidian" />
+
+    <item
+        android:id="@+id/menu_export_notion"
+        android:title="导出到 Notion" />
+
+</menu>

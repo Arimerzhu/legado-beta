@@ -1,0 +1,40 @@
+[
+  {
+    "sourceUrl": "https://openlibrary.org",
+    "sourceName": "Open Library",
+    "sourceIcon": "",
+    "sourceGroup": "公版书",
+    "sourceComment": "互联网档案馆开放图书馆，海量免费书籍",
+    "sourceType": 1,
+    "enabled": true,
+    "customOrder": 10,
+    "searchUrl": "https://openlibrary.org/search.json?q={keyword}&page={page}&limit=20",
+    "browseUrl": "https://openlibrary.org/subjects/science_fiction.json?limit=20",
+    "detailUrl": "https://openlibrary.org{key}.json"
+  },
+  {
+    "sourceUrl": "https://www.gutenberg.org/ebooks/opds/",
+    "sourceName": "Project Gutenberg",
+    "sourceIcon": "",
+    "sourceGroup": "公版书",
+    "sourceComment": "古腾堡计划，70000+ 免费英文公版书（OPDS）",
+    "sourceType": 0,
+    "enabled": true,
+    "customOrder": 20,
+    "opdsUrl": "https://www.gutenberg.org/ebooks/opds/",
+    "browseUrl": "https://www.gutenberg.org/ebooks/opds/",
+    "searchUrl": "https://www.gutenberg.org/ebooks/search/?query={keyword}&format=opds"
+  },
+  {
+    "sourceUrl": "https://m.gutenberg.org/ebooks/opds/",
+    "sourceName": "Gutenberg (热门)",
+    "sourceIcon": "",
+    "sourceGroup": "公版书",
+    "sourceComment": "古腾堡计划热门书籍（OPDS）",
+    "sourceType": 0,
+    "enabled": true,
+    "customOrder": 30,
+    "opdsUrl": "https://m.gutenberg.org/ebooks/opds/",
+    "browseUrl": "https://m.gutenberg.org/ebooks/opds/"
+  }
+]

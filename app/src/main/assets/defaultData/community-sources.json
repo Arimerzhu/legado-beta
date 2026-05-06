@@ -1,0 +1,78 @@
+[
+  {
+    "sourceUrl": "https://openlibrary.org",
+    "sourceName": "Open Library",
+    "sourceIcon": "",
+    "sourceGroup": "公版书",
+    "sourceComment": "互联网档案馆开放图书馆，海量免费书籍",
+    "sourceType": 1,
+    "enabled": true,
+    "customOrder": 10,
+    "searchUrl": "https://openlibrary.org/search.json?q={keyword}&page={page}&limit=20",
+    "browseUrl": "https://openlibrary.org/subjects/science_fiction.json?limit=20",
+    "detailUrl": "https://openlibrary.org{key}.json"
+  },
+  {
+    "sourceUrl": "https://www.gutenberg.org/ebooks/opds/",
+    "sourceName": "Project Gutenberg",
+    "sourceIcon": "",
+    "sourceGroup": "公版书",
+    "sourceComment": "古腾堡计划，70000+ 免费英文公版书（OPDS）",
+    "sourceType": 0,
+    "enabled": true,
+    "customOrder": 20,
+    "opdsUrl": "https://www.gutenberg.org/ebooks/opds/",
+    "browseUrl": "https://www.gutenberg.org/ebooks/opds/",
+    "searchUrl": "https://www.gutenberg.org/ebooks/search/?query={keyword}&format=opds"
+  },
+  {
+    "sourceUrl": "https://m.gutenberg.org/ebooks/opds/",
+    "sourceName": "Gutenberg (热门)",
+    "sourceIcon": "",
+    "sourceGroup": "公版书",
+    "sourceComment": "古腾堡计划热门书籍（OPDS）",
+    "sourceType": 0,
+    "enabled": true,
+    "customOrder": 30,
+    "opdsUrl": "https://m.gutenberg.org/ebooks/opds/",
+    "browseUrl": "https://m.gutenberg.org/ebooks/opds/"
+  },
+  {
+    "sourceUrl": "https://catalog.feedbooks.com",
+    "sourceName": "Feedbooks",
+    "sourceIcon": "",
+    "sourceGroup": "公版书",
+    "sourceComment": "Feedbooks 公版书目录，支持 OPDS 协议",
+    "sourceType": 0,
+    "enabled": true,
+    "customOrder": 40,
+    "opdsUrl": "https://catalog.feedbooks.com/catalog/index.atom",
+    "browseUrl": "https://catalog.feedbooks.com/catalog/index.atom",
+    "searchUrl": "https://catalog.feedbooks.com/search.atom?query={keyword}"
+  },
+  {
+    "sourceUrl": "https://standardebooks.org/opds",
+    "sourceName": "Standard Ebooks",
+    "sourceIcon": "",
+    "sourceGroup": "公版书",
+    "sourceComment": "精美排版的公版书，EPUB/Kindle/AZW3 格式",
+    "sourceType": 0,
+    "enabled": true,
+    "customOrder": 50,
+    "opdsUrl": "https://standardebooks.org/opds",
+    "browseUrl": "https://standardebooks.org/opds",
+    "searchUrl": "https://standardebooks.org/ebooks?query={keyword}"
+  },
+  {
+    "sourceUrl": "https://manybooks.net",
+    "sourceName": "ManyBooks",
+    "sourceIcon": "",
+    "sourceGroup": "公版书",
+    "sourceComment": "50000+ 免费电子书，支持多种格式下载",
+    "sourceType": 1,
+    "enabled": true,
+    "customOrder": 60,
+    "searchUrl": "https://manybooks.net/search?keyword={keyword}",
+    "browseUrl": "https://manybooks.net/categories"
+  }
+]
